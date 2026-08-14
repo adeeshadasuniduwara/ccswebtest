@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+  // Stop the browser from restoring the old scroll position on refresh — always land at the top
+  // (unless the URL itself points to a section, e.g. a #calendar link).
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+</script>
+<title>Creative Canvas Studio | Wedding & Event Photography, Videography, Drone Coverage in Colombo, Kandy, Sri Lanka</title>
+<!-- 🔧 Google Analytics — replace G-QNV9N86WYD with your real Measurement ID from analytics.google.com, or delete this block if you don't want analytics. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QNV9N86WYD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!location.hostname.includes('localhost')) {
+    gtag('js', new Date());
+    gtag('config', 'G-QNV9N86WYD');
+  }
+</script>
+<meta name="description" content="Creative Canvas Studio — professional wedding & event photography, videography, drone (dronography) and editing services across Sri Lanka, including Colombo, Kandy, and Galle. Sri Lanka's first all-in-one online booking studio.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#07070a" id="themeColorMeta">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Canvas Studio">
+<!-- Structured data — helps Google show rich results (rating, phone, etc). The aggregateRating block is filled in automatically by JS once real reviews load, so it always reflects real data (never fake numbers). -->
+<script type="application/ld+json" id="localBusinessSchema">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Creative Canvas Studio",
+  "image": "https://adeeshadasuniduwara.github.io/creative-canvas/assets/banner.jpg",
+  "url": "https://adeeshadasuniduwara.github.io/creative-canvas/",
+  "telephone": "+94717935537",
+  "email": "adeeshadasuniduwara@gmail.com",
+  "priceRange": "Rs.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "LK"
+  },
+  "description": "Photography, videography, dronography and editing studio based in Sri Lanka.",
+  "areaServed": [
+    { "@type": "City", "name": "Colombo" },
+    { "@type": "City", "name": "Kandy" },
+    { "@type": "City", "name": "Galle" },
+    { "@type": "Country", "name": "Sri Lanka" }
+  ],
+  "sameAs": []
+}
+</script>
+
+<!-- Open Graph / social sharing preview -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Creative Canvas Studio">
+<meta property="og:description" content="Photography · Videography · Dronography · Editing — We visualize. We create. We inspire.">
+<meta property="og:image" content="https://adeeshadasuniduwara.github.io/creative-canvas/assets/banner.jpg">
+<meta property="og:url" content="https://adeeshadasuniduwara.github.io/creative-canvas/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Creative Canvas Studio">
+<meta name="twitter:description" content="Photography · Videography · Dronography · Editing — We visualize. We create. We inspire.">
+<meta name="twitter:image" content="https://adeeshadasuniduwara.github.io/creative-canvas/assets/banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- EmailJS — sends signup verification codes and notifies the owner of payment proofs. See FIREBASE-SETUP.md. -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@4.1.1/dist/tesseract.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  // 🔧 PASTE YOUR EMAILJS PUBLIC KEY / SERVICE ID / TEMPLATE IDs HERE (see FIREBASE-SETUP.md)
+  window.EMAILJS_PUBLIC_KEY = "w8y6LpVMilVlwZ67D";
+  window.EMAILJS_SERVICE_ID = "service_thqgwvv";
+  window.EMAILJS_OTP_TEMPLATE_ID = "template_r0269wb";
+  window.EMAILJS_PAYMENT_TEMPLATE_ID = "YOUR_EMAILJS_PAYMENT_TEMPLATE_ID";
+  window.EMAILJS_REFERRAL_REQUEST_TEMPLATE_ID = "YOUR_EMAILJS_REFERRAL_REQUEST_TEMPLATE_ID";
+  window.EMAILJS_REFERRAL_REQUEST_AUTOREPLY_TEMPLATE_ID = "YOUR_EMAILJS_REFERRAL_REQUEST_AUTOREPLY_TEMPLATE_ID";
+  window.EMAILJS_REFERRAL_APPROVED_TEMPLATE_ID = "YOUR_EMAILJS_REFERRAL_APPROVED_TEMPLATE_ID";
+  window.EMAILJS_ORDER_READY_TEMPLATE_ID = "YOUR_EMAILJS_ORDER_READY_TEMPLATE_ID";
+  if (window.emailjs && window.EMAILJS_PUBLIC_KEY !== "YOUR_EMAILJS_PUBLIC_KEY") {
+    window.emailjs.init({ publicKey: window.EMAILJS_PUBLIC_KEY });
+  }
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="adminWarningBanner" style="display:none;"></div>
+
+<header>
+  <nav>
+    <div class="brand-mark">
+      <img src="assets/logo.jpg" alt="Creative Canvas Studio logo">
+      <span>CREATIVE CANVAS <span style="opacity:.5;font-weight:400;">STUDIO</span></span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#portfolio" data-i18n="navPortfolio">Portfolio</a>
+      <a href="#shop" data-i18n="navPackages">Packages</a>
+      <a href="#reviews" data-i18n="navReviews">Reviews</a>
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#team" data-i18n="navTeam">Team</a>
+      <a href="#leaderboard" data-i18n="navLeaderboard" id="navLeaderboardLink" style="display:none;">Leaderboard</a>
+      <a href="#calendar" data-i18n="navCalendar">Calendar</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <a href="https://wa.me/94717935537" class="nav-cta" target="_blank" rel="noopener" data-i18n="navBook">Book on WhatsApp</a>
+      <button type="button" class="theme-toggle-btn" id="langToggleBtn" aria-label="Toggle language" style="font-size:11px;font-weight:700;">EN</button>
+      <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cycle theme: Light, Dark, High Contrast, System" title="Theme: System">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" id="themeIcon"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+      </button>
+      <a href="#" id="signInBtn" class="nav-cta">Sign In</a>
+      <div class="notif-bell-wrap" id="notifBellWrap" style="display:none;">
+        <button type="button" class="theme-toggle-btn" id="notifBellBtn" aria-label="Notifications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <span id="notifBadge" style="display:none;">0</span>
+        </button>
+        <div class="notif-dropdown" id="notifDropdown">
+          <div class="notif-dropdown-head">Notifications</div>
+          <div id="notifList"><p style="color:var(--muted);font-size:13px;padding:16px;">No notifications yet.</p></div>
+        </div>
+      </div>
+      <div class="user-badge" id="userBadge" style="display:none;">
+        <span class="user-avatar" id="userAvatar">U</span>
+        <span id="userNameLabel">Account</span>
+        <div class="user-dropdown">
+          <a href="#" id="editProfileBtn">Edit Profile</a>
+          <a href="#" id="myOrdersBtn">My Orders</a>
+          <a href="#" id="myReviewsBtn">My Reviews</a>
+          <a href="#" id="referralsBtn" style="display:none;">🎁 Referrals</a>
+          <a href="#" id="walletBtn" style="display:none;color:var(--gold-text);">💰 My Wallet</a>
+          <a href="#" id="verifyEmailBtn" style="display:none;color:var(--gold-text);">⚠️ Verify Email</a>
+          <a href="#" id="adminBtn" style="display:none;">Admin Panel</a>
+          <a href="#" id="signOutBtn">Sign Out</a>
+        </div>
+      </div>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<!-- Mobile-only account sheet: fully separate from the desktop dropdown above, avoids all CSS conflicts -->
+<div class="modal-overlay" id="mobileAccountSheet" style="display:none;">
+  <div class="mobile-sheet-card">
+    <div class="mobile-sheet-handle"></div>
+    <div class="mobile-sheet-header">
+      <span class="user-avatar" id="mSheetAvatar" style="width:38px;height:38px;font-size:15px;">U</span>
+      <span id="mSheetName" style="font-size:16px;font-weight:700;">Account</span>
+      <button type="button" id="mSheetClose" aria-label="Close" style="margin-left:auto;background:none;border:none;color:var(--muted);font-size:26px;line-height:1;">&times;</button>
+    </div>
+    <a href="#" class="mobile-sheet-item" id="mEditProfileBtn">👤 Edit Profile</a>
+    <a href="#" class="mobile-sheet-item" id="mMyOrdersBtn">📦 My Orders</a>
+    <a href="#" class="mobile-sheet-item" id="mMyReviewsBtn">⭐ My Reviews</a>
+    <a href="#" class="mobile-sheet-item" id="mReferralsBtn">🎁 Referrals</a>
+    <a href="#" class="mobile-sheet-item" id="mWalletBtn" style="display:none;color:var(--gold-text);">💰 My Wallet</a>
+    <a href="#" class="mobile-sheet-item" id="mVerifyEmailBtn" style="display:none;color:var(--gold-text);">⚠️ Verify Email</a>
+    <a href="#" class="mobile-sheet-item" id="mAdminBtn" style="display:none;">🛠️ Admin Panel</a>
+    <a href="#" class="mobile-sheet-item danger" id="mSignOutBtn">Sign Out</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="sl-first-badge">🇱🇰 Sri Lanka's First Time — Book Every Service Online, All in One Place</span>
+      <span class="eyebrow" data-i18n="heroEyebrow">Photography · Videography · Dronography · Editing</span>
+      <h1 data-i18n-html="heroTitle">We visualize.<br>We create.<br><span class="grad-text">We inspire.</span></h1>
+      <p class="lead" data-i18n="heroLead">Creative Canvas Studio is a full-service visual studio — we shoot it, fly it, and edit it, so every story you tell looks exactly the way it deserves to.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/94717935537" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="heroBookBtn">Book a Session</a>
+        <a href="#portfolio" class="btn btn-outline" data-i18n="heroWorkBtn">See Our Work</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="assets/banner.jpg" alt="Creative Canvas Studio — Photography, Videography, Dronography, Editing">
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-track">
+    <span><b>Creative Work</b> · Professional Team · Passion &amp; Quality · On Time Delivery</span>
+    <span><b>Creative Work</b> · Professional Team · Passion &amp; Quality · On Time Delivery</span>
+    <span><b>Creative Work</b> · Professional Team · Passion &amp; Quality · On Time Delivery</span>
+    <span><b>Creative Work</b> · Professional Team · Passion &amp; Quality · On Time Delivery</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerServices">What We Do</span>
+      <h2>Every angle, covered.</h2>
+      <p>From ground level to the sky, and from raw footage to the final cut — one studio handles it all.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <span class="service-num">01</span>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <h3>Photography</h3>
+        <p>Capture every moment — portraits, events, products and brand shoots with a sharp creative eye.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">02</span>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+        <h3>Videography</h3>
+        <p>Cinematic stories, beautifully told — from concept to final frame, made to move your audience.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">03</span>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M6 8v8M18 8v8M8 18h8"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+        <h3>Dronography</h3>
+        <p>A new perspective from above — aerial shots that give your project scale and drama.</p>
+      </div>
+      <div class="service-card reveal">
+        <span class="service-num">04</span>
+        <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12a3 3 0 1 0 3 3V6a3 3 0 1 0-3-3z"/><path d="M18 3v12"/><circle cx="18" cy="18" r="3"/></svg></div>
+        <h3>Editing</h3>
+        <p>Perfecting moments, frame by frame — colour, sound and pacing polished to a professional finish.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerPortfolio">Our Work</span>
+      <h2>Portfolio</h2>
+      <p>A growing collection of shoots and edits. New work added regularly — get in touch to see the full reel.</p>
+    </div>
+    <div class="portfolio-filter-pills" id="portfolioFilterPills" style="display:none;"></div>
+    <div class="portfolio-grid" id="portfolioGrid">
+      <p style="color:var(--muted);font-size:14px;grid-column:1/-1;">Portfolio coming soon — check back shortly.</p>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="lightboxModal" style="display:none;background:rgba(2,2,4,0.94);">
+  <button class="modal-close" id="lightboxClose" aria-label="Close" style="position:fixed;top:20px;right:24px;font-size:32px;">&times;</button>
+  <button type="button" id="lightboxPrev" class="lightbox-nav-btn lightbox-prev" aria-label="Previous photo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <div id="lightboxContent" style="max-width:90vw;max-height:85vh;"></div>
+  <button type="button" id="lightboxNext" class="lightbox-nav-btn lightbox-next" aria-label="Next photo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+</div>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerPackages">Packages</span>
+      <h2>Book a package.</h2>
+      <p>Pick a package and add it to your cart — we'll confirm details and payment with you directly.</p>
+    </div>
+    <div id="todayRateBadge" style="display:none;"></div>
+    <div class="package-search-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="packageSearchInput" placeholder="Search packages… (e.g. wedding, drone, editing)">
+    </div>
+    <div id="recentlyViewedStrip" style="display:none;"></div>
+    <div id="shopGrid" class="shop-categorized">
+      <p style="color:var(--muted);font-size:14px;">Packages coming soon — check back shortly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerReviews">Client Reviews</span>
+      <h2>What clients say</h2>
+      <p>Real feedback from real clients — every rating below was left directly on this page.</p>
+    </div>
+
+    <div class="rating-summary reveal">
+      <div class="big-score" id="avgScore">–</div>
+      <div class="rating-summary-meta">
+        <div class="big-stars" id="summaryStars">☆☆☆☆☆</div>
+        <div class="review-count" id="reviewCount">Be the first to leave a review</div>
+      </div>
+    </div>
+
+    <div class="review-form-card reveal">
+      <h3>Leave a review</h3>
+      <div id="reviewSignedOut">
+        <p style="color:var(--muted);font-size:14.5px;margin-bottom:18px;">Sign in to leave a review — this keeps ratings genuine and lets you see your own review history.</p>
+        <button type="button" class="btn btn-primary" id="reviewSignInBtn">Sign In to Review</button>
+      </div>
+      <form id="reviewForm" style="display:none;">
+        <input type="hidden" id="revName">
+        <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Star rating">
+          <span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span>
+        </div>
+        <textarea id="revComment" placeholder="Share your experience with Creative Canvas Studio..." required maxlength="500"></textarea>
+        <label class="file-label">📎 Add a screenshot (optional)
+          <input type="file" id="revImage" accept="image/*">
+        </label>
+        <img id="imgPreview" style="display:none">
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Submit Review</button>
+        <p id="formMsg"></p>
+      </form>
+    </div>
+
+    <div class="reviews-list" id="reviewsList">
+      <p class="review-empty">Loading reviews…</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-inner">
+    <img src="assets/logo.jpg" alt="Creative Canvas Studio" class="reveal">
+    <div class="about-text reveal">
+      <span class="kicker" data-i18n="kickerAbout">About Us</span>
+      <h2 style="font-size:clamp(24px,3vw,32px);font-weight:700;margin-bottom:18px;">One studio, every visual craft.</h2>
+      <p>Creative Canvas Studio brings photography, videography, drone work and editing under one roof, so clients get a consistent look across every deliverable instead of piecing it together from different vendors.</p>
+      <p>We're based in Sri Lanka and shoot weddings, events, and commercial projects island-wide — including Colombo, Kandy, and Galle — as Sri Lanka's first all-in-one online booking studio.</p>
+      <p>Every project runs through the same standard: creative work, a professional team, genuine passion for quality, and delivery on time — every time.</p>
+    </div>
+  </div>
+</section>
+
+<section id="leaderboard" style="display:none;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerReferral">Referral Program</span>
+      <h2>Monthly Leaderboard</h2>
+      <p>Refer friends, climb the board — top referrer each month gets a surprise discount.</p>
+    </div>
+    <div id="countdownBanner"></div>
+    <div id="winnerBanner"></div>
+    <div class="leaderboard-card reveal">
+      <div id="leaderboardList"><p style="color:var(--muted);font-size:14px;">Loading leaderboard…</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="referralStartingSoon" style="display:none;background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap" style="text-align:center;">
+    <div class="section-head reveal" style="text-align:center;">
+      <span class="kicker">🎁 Something's Coming</span>
+      <h2>Our Referral Program opens soon…</h2>
+    </div>
+    <div id="startingSoonBanner"></div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="walletModal" style="display:none;">
+  <div class="modal-card" style="max-width:400px;text-align:center;">
+    <button class="modal-close" id="walletModalClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:14px;">💰 My Wallet</h3>
+    <div id="walletModalContent"></div>
+  </div>
+</div>
+
+<section id="calendar" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerCalendar">Availability</span>
+      <h2>Booking Calendar</h2>
+      <p>Dates highlighted in pink already have a shoot booked — everything else is open.</p>
+    </div>
+    <p id="calendarAdminHint" style="display:none;color:var(--gold-text);font-size:12.5px;text-align:center;margin-bottom:14px;">✏️ Admin mode: click any date to mark it booked/free.</p>
+    <div class="calendar-year-grid reveal" id="calendarYearGrid">
+      <p style="color:var(--muted);font-size:14px;">Loading calendar…</p>
+    </div>
+    <div class="cal-legend">
+      <span><span class="cal-dot" style="background:rgba(255,61,119,0.5);"></span> Booked</span>
+      <span><span class="cal-dot" style="background:transparent;border:1px solid var(--blue);"></span> Today</span>
+    </div>
+    <div style="max-width:420px;margin:32px auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;">
+      <p style="font-size:13.5px;color:var(--muted);margin-bottom:14px;">Date you want already booked? Join the waitlist and we'll notify you if it opens up.</p>
+      <div style="display:flex;gap:8px;">
+        <input type="date" id="waitlistDate" style="flex:1;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;">
+        <button type="button" class="btn btn-primary" id="waitlistBtn">Notify Me</button>
+      </div>
+      <p id="waitlistMsg" style="font-size:12.5px;margin-top:10px;min-height:14px;"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TEAM SECTION — placeholder avatars for now.
+     To add a real photo later: replace the <svg>...</svg> inside
+     .team-avatar-inner with <img src="assets/team/FILENAME.jpg" alt="Name">
+     and update the name/role text below.
+============================================================ -->
+<section id="team">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerTeam">Meet The Team</span>
+      <h2>The people behind the lens.</h2>
+      <p>The people you'll be working with.</p>
+    </div>
+    <div class="team-grid" id="teamGrid">
+      <p style="color:var(--muted);font-size:14px;">Loading team…</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker" data-i18n="kickerWhy">Why Creative Canvas</span>
+      <h2>Built on four things.</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><h4>Creative Work</h4><p>Ideas shaped around your story, not a template.</p></div>
+      <div class="why-item reveal"><h4>Professional Team</h4><p>Experienced hands behind every camera and edit.</p></div>
+      <div class="why-item reveal"><h4>Passion &amp; Quality</h4><p>We care about the details others skip.</p></div>
+      <div class="why-item reveal"><h4>On Time Delivery</h4><p>Your deadline is our deadline.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">FAQ</span>
+      <h2>Common questions, answered.</h2>
+      <p>Everything you need to know about booking photography, videography, dronography, and editing with us in Sri Lanka.</p>
+    </div>
+    <div id="faqList" style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px;"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div>
+        <h2>Let's create something together.</h2>
+        <p>Have a shoot, event or project in mind? Message us on WhatsApp or email — we usually reply the same day.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="contact-link" href="https://wa.me/94717935537" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          +94 71 793 5537
+        </a>
+        <a class="contact-link" href="mailto:adeeshadasuniduwara@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          adeeshadasuniduwara@gmail.com
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <p>© <span id="year"></span> Creative Canvas Studio. All rights reserved.</p>
+    <div class="foot-social">
+      <a href="https://wa.me/94717935537" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:adeeshadasuniduwara@gmail.com">Email</a>
+      <a href="terms-of-service.html">Terms & Cancellation</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="#" id="reduceMotionToggle" role="switch" aria-checked="false">Reduce Motion: Off</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="authModal" style="display:none;">
+  <div class="modal-card">
+    <button class="modal-close" id="authClose" aria-label="Close">&times;</button>
+    <div class="auth-tabs">
+      <button class="auth-tab active" data-tab="signin" type="button">Sign In</button>
+      <button class="auth-tab" data-tab="signup" type="button">Sign Up</button>
+    </div>
+    <form id="signInForm" class="auth-form">
+      <input type="email" id="siEmail" placeholder="Email" required autocomplete="email">
+      <input type="password" id="siPassword" placeholder="Password" required autocomplete="current-password">
+      <button type="submit" class="btn btn-primary">Sign In</button>
+      <a href="#" id="forgotPasswordLink" style="font-size:12.5px;color:var(--muted);text-align:center;">Forgot password?</a>
+    </form>
+    <form id="signUpForm" class="auth-form" style="display:none;" onsubmit="return false;">
+      <div id="signUpStep1" style="display:flex;flex-direction:column;gap:14px;">
+        <select id="suTitle" required style="background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:13px 16px;color:var(--text);font-family:'Inter';font-size:14.5px;">
+          <option value="" disabled selected>Title</option>
+          <option value="Mr">Mr.</option>
+          <option value="Mrs">Mrs.</option>
+          <option value="Ms">Ms.</option>
+          <option value="Miss">Miss</option>
+        </select>
+        <input type="text" id="suName" placeholder="Your name" required autocomplete="name">
+        <input type="email" id="suEmail" placeholder="Email" required autocomplete="email">
+        <input type="password" id="suPassword" placeholder="Password (min 6 characters)" required minlength="6" autocomplete="new-password">
+        <p style="font-size:11.5px;color:var(--muted);margin-top:-10px;">🔒 Use a strong password (letters, numbers, symbols) — avoid simple ones like "123456".</p>
+        <input type="tel" id="suWhatsapp" placeholder="WhatsApp number (e.g. 94771234567)" required pattern="[0-9+ ]{9,15}">
+        <button type="button" class="btn btn-primary" id="sendSignupCodeBtn">Send Verification Code</button>
+      </div>
+      <div id="signUpStep2" style="display:none;flex-direction:column;gap:14px;">
+        <p style="font-size:13px;color:var(--muted);margin:0;">Enter the 6-digit code sent to <b id="signupEmailLabel" style="color:var(--text);"></b></p>
+        <input type="text" id="signupOtpInput" class="otp-input" maxlength="6" inputmode="numeric" placeholder="------" style="margin-bottom:0;">
+        <button type="button" class="btn btn-primary" id="completeSignupBtn">Verify &amp; Create Account</button>
+        <span style="font-size:12.5px;color:var(--muted);text-align:center;">Didn't get it? <a href="#" id="resendSignupCode" style="color:var(--blue);font-weight:600;">Resend code</a> · <a href="#" id="editSignupDetails" style="color:var(--muted);">Edit details</a></span>
+      </div>
+      <p id="signupMsg" style="font-size:13px;min-height:16px;"></p>
+    </form>
+    <div class="auth-divider">or continue with</div>
+    <div class="auth-social">
+      <button type="button" class="btn btn-outline" id="googleBtn">Continue with Google</button>
+    </div>
+    <p id="authMsg"></p>
+  </div>
+</div>
+
+<div class="modal-overlay" id="editProfileModal" style="display:none;">
+  <div class="modal-card" style="max-width:380px;">
+    <button class="modal-close" id="editProfileClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:18px;">Edit Profile</h3>
+    <form id="editProfileForm" class="auth-form">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:6px;">
+        <div class="team-avatar" style="width:64px;height:64px;margin:0;flex-shrink:0;"><div class="team-avatar-inner" id="epPhotoPreviewWrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div></div>
+        <label class="file-label" style="flex:1;margin-bottom:0;text-align:center;">📷 Change photo
+          <input type="file" id="epPhoto" accept="image/*" style="display:none;">
+        </label>
+      </div>
+      <select id="epTitle" style="background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:13px 16px;color:var(--text);font-family:'Inter';font-size:14.5px;">
+        <option value="">Title</option>
+        <option value="Mr">Mr.</option>
+        <option value="Mrs">Mrs.</option>
+        <option value="Ms">Ms.</option>
+        <option value="Miss">Miss</option>
+      </select>
+      <input type="text" id="epName" placeholder="Your name" required>
+      <input type="tel" id="epWhatsapp" placeholder="WhatsApp number" pattern="[0-9+ ]{9,15}">
+      <button type="submit" class="btn btn-primary">Save Changes</button>
+      <p id="editProfileMsg" style="font-size:13px;min-height:16px;"></p>
+    </form>
+    <div id="setPasswordBox" style="display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:18px;">
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:10px;" id="setPasswordLabel">Add a password to your account so you can also sign in with Email + Password (useful for the desktop Admin app).</p>
+      <input type="password" id="newAccountPassword" placeholder="New password (min 6 characters)" minlength="6" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:13px 16px;color:var(--text);font-family:'Inter';font-size:14.5px;margin-bottom:10px;">
+      <button type="button" class="btn btn-outline" id="setPasswordBtn" style="width:100%;justify-content:center;">Set Password</button>
+      <p id="setPasswordMsg" style="font-size:12.5px;min-height:16px;margin-top:8px;"></p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="myReviewsModal" style="display:none;">
+  <div class="modal-card" style="max-width:460px;">
+    <button class="modal-close" id="myReviewsClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:6px;">My Reviews</h3>
+    <p style="color:var(--muted);font-size:13.5px;margin-bottom:6px;">Every review you've left on Creative Canvas Studio.</p>
+    <div class="my-reviews-list" id="myReviewsList"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="myOrdersModal" style="display:none;">
+  <div class="modal-card" style="max-width:480px;">
+    <button class="modal-close" id="myOrdersClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:6px;">My Orders</h3>
+    <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Track progress and payments for your bookings.</p>
+    <div id="myOrdersList"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="adminModal" style="display:none;">
+  <div class="modal-card" id="adminModalCard">
+    <button class="modal-close" id="adminModalClose" aria-label="Close">&times;</button>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:10px;">
+      <div>
+        <p id="adminBreadcrumb" style="font-size:12px;color:var(--muted);margin:0 0 4px;">Admin Panel <span style="opacity:0.5;">›</span> Orders</p>
+        <h3 style="font-size:19px;font-weight:700;margin:0;" id="adminPanelTitle">Admin — Orders</h3>
+      </div>
+      <button type="button" id="exportBackupBtn" class="mini-btn" style="display:none;">⬇️ Backup All Data</button>
+    </div>
+    <div id="adminStatsBar" class="ref-stat-row" style="grid-template-columns:repeat(3,1fr);margin-bottom:20px;">
+      <div><div class="val" id="statTotalIncome">–</div><div class="lbl">Total Income (Rs.)</div></div>
+      <div><div class="val" id="statMonthOrders">–</div><div class="lbl">Orders This Month</div></div>
+      <div><div class="val" id="statPending">–</div><div class="lbl">Pending Payments (Rs.)</div></div>
+    </div>
+    <div id="adminInsightsBox" style="display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;flex-wrap:wrap;gap:10px;">
+        <h4 style="font-size:14px;margin:0;" id="incomeChartTitle">Income — Last 6 Months</h4>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <select id="incomePeriodSelect" style="background:var(--bg-alt);border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--text);font-family:'Inter';font-size:12px;">
+            <option value="3">Last 3 Months</option>
+            <option value="6" selected>Last 6 Months</option>
+            <option value="12">Last 12 Months</option>
+            <option value="24">Last 24 Months</option>
+            <option value="custom">Custom Range…</option>
+          </select>
+          <span id="incomeCustomRangeWrap" style="display:none;align-items:center;gap:6px;">
+            <input type="month" id="incomeRangeFrom" style="background:var(--bg-alt);border:1px solid var(--line);border-radius:8px;padding:6px 8px;color:var(--text);font-family:'Inter';font-size:12px;">
+            <span style="color:var(--muted);font-size:12px;">to</span>
+            <input type="month" id="incomeRangeTo" style="background:var(--bg-alt);border:1px solid var(--line);border-radius:8px;padding:6px 8px;color:var(--text);font-family:'Inter';font-size:12px;">
+            <button type="button" id="incomeRangeApplyBtn" class="mini-btn">Apply</button>
+          </span>
+          <button type="button" id="toggleInsightsBtn" class="mini-btn">Hide</button>
+        </div>
+      </div>
+      <div id="insightsBody">
+        <canvas id="incomeChart" height="90"></canvas>
+        <h4 style="font-size:14px;margin:20px 0 10px;">🏆 Most Popular Packages</h4>
+        <div id="popularPackagesList" style="display:flex;flex-direction:column;gap:6px;"></div>
+      </div>
+    </div>
+    <div class="auth-tabs admin-tabs" style="margin-bottom:22px;">
+      <button class="auth-tab active" id="adminTabOrders" type="button">Orders</button>
+      <button class="auth-tab" id="adminTabCustomers" type="button">Customers</button>
+      <button class="auth-tab" id="adminTabProducts" type="button" style="display:none;">Packages</button>
+      <button class="auth-tab" id="adminTabPortfolio" type="button" style="display:none;">Portfolio</button>
+      <button class="auth-tab" id="adminTabTeam" type="button" style="display:none;">Team</button>
+      <button class="auth-tab" id="adminTabAdmins" type="button" style="display:none;">Admins</button>
+      <button class="auth-tab" id="adminTabReferrals" type="button" style="display:none;">Referrals</button>
+      <button class="auth-tab" id="adminTabWallets" type="button" style="display:none;">Wallets</button>
+      <button class="auth-tab" id="adminTabBookings" type="button">Booking Requests</button>
+      <button class="auth-tab" id="adminTabWaitlist" type="button">Waitlist</button>
+      <button class="auth-tab" id="adminTabActivity" type="button" style="display:none;">Activity Log</button>
+      <button class="auth-tab" id="adminTabChatInsights" type="button" style="display:none;">Chat Insights</button>
+      <button class="auth-tab" id="adminTabPermissions" type="button" style="display:none;">Admin Access</button>
+    </div>
+    <div id="adminOrdersView">
+    <form id="adminOrderForm" class="admin-form">
+      <input type="email" id="ordEmail" placeholder="Customer email" required class="full">
+      <input type="text" id="ordTitle" placeholder="Order title (e.g. Wedding Shoot)" required class="full">
+      <label style="grid-column:1/-1;font-size:12px;color:var(--muted);margin-bottom:-6px;">Event / Shoot Date</label>
+      <input type="date" id="ordEventDate" required class="full">
+      <input type="number" id="ordDays" placeholder="Days to complete" required min="1">
+      <input type="number" id="ordTotal" placeholder="Total amount (Rs.)" required min="0">
+      <input type="number" id="ordAdvance" placeholder="Advance paid (Rs.)" required min="0">
+      <button type="submit" class="btn btn-primary full">Add Order</button>
+      <p id="adminMsg" class="full" style="font-size:13px;min-height:16px;"></p>
+    </form>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+      <h4 style="font-size:14px;color:var(--muted);margin:0;">All Orders</h4>
+      <button type="button" id="toggleArchivedBtn" class="mini-btn" data-showing="active">📦 Archived Orders</button>
+    </div>
+    <input type="text" id="orderSearchInput" placeholder="Search by customer email or order title…" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:14px;">
+    <div id="orderBulkBar" style="display:none;background:var(--card);border:1px solid var(--pink);border-radius:12px;padding:10px 14px;margin-bottom:12px;display:none;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+      <span id="orderBulkCount" style="font-size:12.5px;font-weight:600;"></span>
+      <div style="display:flex;gap:8px;">
+        <button type="button" id="bulkMarkReadyBtn" class="mini-btn">Mark Ready</button>
+        <button type="button" id="bulkArchiveBtn" class="mini-btn danger">Archive Selected</button>
+      </div>
+    </div>
+    <div id="adminOrdersList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminCustomersView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Every customer who has signed up, left a review, or placed an order — reach out anytime.</p>
+      <input type="text" id="customerSearchInput" placeholder="Search by name or email…" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:14px;">
+      <div id="adminCustomersList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminAdminsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Add trusted people who can upload Drive links and contact customers. Only you can approve payments or manage this list.</p>
+      <form id="addAdminForm" style="display:flex;gap:10px;margin-bottom:20px;">
+        <input type="email" id="newAdminEmail" placeholder="Admin's email" required style="flex:1;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;">
+        <button type="submit" class="btn btn-primary">Add</button>
+      </form>
+      <div id="adminAdminsList" class="admin-list-grid"></div>
+      <button type="button" id="changeAdminCodeBtn" class="mini-btn" style="margin-top:20px;">🔐 Change Admin Access Code</button>
+    </div>
+    <div id="adminPermissionsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Choose which admin panel sections each admin can access. Select an admin below, then tick the sections they should see.</p>
+      <select id="permAdminSelect" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:16px;">
+        <option value="">Select an admin…</option>
+      </select>
+      <div id="permCheckboxList" style="display:none;">
+        <div id="permCheckboxGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:18px;"></div>
+        <button type="button" id="savePermissionsBtn" class="btn btn-primary">Save Access</button>
+        <p id="permMsg" style="font-size:13px;min-height:16px;margin-top:10px;"></p>
+      </div>
+    </div>
+    <div id="adminProductsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Add packages/services with pricing — customers can add them to their cart from the Packages section.</p>
+      <form id="adminProductForm" class="admin-form">
+        <input type="text" id="prodSection" placeholder="Section (e.g. 🎂 Personal & Family Shoots)" required class="full">
+        <input type="text" id="prodName" placeholder="Package name (e.g. Kids Birthday Party)" required class="full">
+        <input type="text" id="prodDesc" placeholder="Short description" class="full">
+        <div class="full">
+          <label style="display:block;font-size:12px;color:var(--muted);margin-bottom:8px;">Price Tiers (add as many as this package needs — Photo / Video / Full Combo, or just one)</label>
+          <div id="prodTiersList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:10px;"></div>
+          <button type="button" id="addTierBtn" class="mini-btn">+ Add Price Tier</button>
+        </div>
+        <div class="full" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <label class="file-label" style="display:inline-flex;align-items:center;gap:8px;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 16px;cursor:pointer;font-size:13px;">
+            📤 Upload Image
+            <input type="file" id="prodImageUpload" accept="image/*" style="display:none;">
+          </label>
+          <button type="button" id="prodGalleryBtn" class="btn btn-outline" style="padding:11px 16px;">🖼️ Choose from Gallery</button>
+          <img id="prodImagePreview" style="display:none;width:60px;height:60px;object-fit:cover;border-radius:10px;border:1px solid var(--line);">
+          <span id="prodImageStatus" style="font-size:12px;color:var(--muted);"></span>
+        </div>
+        <button type="submit" class="btn btn-primary full">Add Package</button>
+        <p id="adminProductMsg" class="full" style="font-size:13px;min-height:16px;"></p>
+      </form>
+      <p style="color:var(--muted);font-size:12.5px;margin:-10px 0 20px;">Sections are just plain text — type any name (with an emoji if you like) and packages with the same section text automatically group together on the site.</p>
+      <h4 style="font-size:14px;color:var(--muted);margin-bottom:12px;">All Packages</h4>
+      <div id="adminProductsList" class="admin-list-grid" style="grid-template-columns:1fr;"></div>
+    </div>
+    <div id="adminPortfolioView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Add finished work to the public Portfolio gallery. Leave "Video URL" blank for a photo tile, or add a YouTube/Vimeo link for a video tile (thumbnail image still required).</p>
+      <form id="adminPortfolioForm" class="admin-form">
+        <input type="text" id="portImage" placeholder="Image / thumbnail URL" required class="full">
+        <input type="text" id="portCaption" placeholder="Caption (e.g. Wedding Highlights)" class="full">
+        <select id="portCategory" class="full" style="background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;">
+          <option value="">Category (optional)</option>
+          <option value="Wedding">💍 Wedding</option>
+          <option value="Birthday">🎂 Birthday & Family</option>
+          <option value="Portrait">📸 Portrait</option>
+          <option value="Commercial">🏢 Commercial</option>
+          <option value="Drone">🚁 Drone</option>
+          <option value="Editing">🎬 Editing</option>
+        </select>
+        <input type="url" id="portVideo" placeholder="Video URL (YouTube/Vimeo) — optional" class="full">
+        <button type="submit" class="btn btn-primary full">Add to Portfolio</button>
+        <p id="adminPortfolioMsg" class="full" style="font-size:13px;min-height:16px;"></p>
+      </form>
+      <h4 style="font-size:14px;color:var(--muted);margin-bottom:12px;">All Portfolio Items</h4>
+      <div id="adminPortfolioList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminTeamView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Add team members with real photos — customers see this on the public "Meet The Team" section.</p>
+      <form id="adminTeamForm" class="admin-form">
+        <input type="text" id="teamName" placeholder="Name" required class="full">
+        <input type="text" id="teamRole" placeholder="Role (e.g. Founder & Creative Director)" required class="full">
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);grid-column:1/-1;">
+          <input type="checkbox" id="teamIsOwner"> This person is the owner (shown first, highlighted)
+        </label>
+        <div class="full" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <label class="file-label" style="display:inline-flex;align-items:center;gap:8px;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 16px;cursor:pointer;font-size:13px;">
+            📤 Upload Photo
+            <input type="file" id="teamImageUpload" accept="image/*" style="display:none;">
+          </label>
+          <button type="button" id="teamGalleryBtn" class="btn btn-outline" style="padding:11px 16px;">🖼️ Choose from Gallery</button>
+          <img id="teamImagePreview" style="display:none;width:60px;height:60px;object-fit:cover;border-radius:50%;border:1px solid var(--line);">
+          <span id="teamImageStatus" style="font-size:12px;color:var(--muted);"></span>
+        </div>
+        <button type="submit" class="btn btn-primary full">Add Team Member</button>
+        <p id="adminTeamMsg" class="full" style="font-size:13px;min-height:16px;"></p>
+      </form>
+      <h4 style="font-size:14px;color:var(--muted);margin-bottom:12px;">All Team Members</h4>
+      <div id="adminTeamList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminReferralsView" style="display:none;">
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:22px;">
+        <h4 style="font-size:14px;margin-bottom:10px;">Active Months</h4>
+        <p style="color:var(--muted);font-size:12.5px;margin-bottom:12px;">Pick which months the Referral Program & Leaderboard run each year. Outside these months, the Leaderboard section and Referrals button are completely hidden from customers — a 24-hour countdown appears just before an active month begins.</p>
+        <div id="monthPickerGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px;"></div>
+        <button type="button" class="btn btn-primary" id="saveMonthScheduleBtn">Save Schedule</button>
+        <p id="monthScheduleMsg" style="font-size:12.5px;min-height:16px;margin-top:8px;"></p>
+      </div>
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">People who requested to join, plus everyone currently active in the referral program. Toggling a switch ON generates their referral link and emails it to them automatically.</p>
+      <div id="adminReferralsList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminWalletsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Give or manage a customer's wallet discount — only you can edit this. Search by their account email.</p>
+      <div style="display:flex;gap:10px;margin-bottom:16px;">
+        <input type="email" id="walletSearchEmail" placeholder="customer@email.com" style="flex:1;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;">
+        <button type="button" class="btn btn-primary" id="walletSearchBtn">Find</button>
+      </div>
+      <div id="walletEditBox" style="display:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;">
+        <p style="font-size:13.5px;font-weight:700;margin-bottom:12px;" id="walletCustomerName"></p>
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:12px;">
+          <input type="checkbox" id="walletHasDiscount"> Has an active wallet discount
+        </label>
+        <input type="number" id="walletPercent" placeholder="Discount % (0-10)" min="0" max="10" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:10px;">
+        <input type="text" id="walletNote" placeholder="Note shown to customer (e.g. You won this month's leaderboard!)" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:12px;">
+        <button type="button" class="btn btn-primary" id="walletSaveBtn" style="width:100%;justify-content:center;">Save Wallet</button>
+        <p id="walletSaveMsg" style="font-size:12.5px;min-height:16px;margin-top:8px;"></p>
+      </div>
+    </div>
+    <div id="adminBookingsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Every cart checkout attempt is saved here automatically the moment the customer clicks Checkout — even if you miss the WhatsApp message, nothing is lost.</p>
+      <div id="adminBookingsList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminWaitlistView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">Customers waiting for a booked date to open up. Email them directly if it frees up.</p>
+      <div id="adminWaitlistList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminActivityView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">A record of key actions taken by admins — who did what, and when.</p>
+      <div id="adminActivityList" class="admin-list-grid"></div>
+    </div>
+    <div id="adminChatInsightsView" style="display:none;">
+      <p style="color:var(--muted);font-size:13.5px;margin-bottom:16px;">What people are actually asking the AI Assistant — use this to spot gaps in the FAQ or confusing spots on the site.</p>
+      <div class="ref-stat-row" style="grid-template-columns:repeat(3,1fr);margin-bottom:20px;">
+        <div><div class="val" id="chatStatTotal">–</div><div class="lbl">Questions Asked</div></div>
+        <div><div class="val" id="chatStatMatched">–</div><div class="lbl">Answered</div></div>
+        <div><div class="val" id="chatStatFallback">–</div><div class="lbl">Couldn't Answer</div></div>
+      </div>
+      <h4 style="font-size:14px;margin-bottom:10px;">🔥 Most Common Topics</h4>
+      <div id="chatTopTopics" style="display:flex;flex-direction:column;gap:6px;margin-bottom:24px;"></div>
+      <h4 style="font-size:14px;margin-bottom:10px;">❓ Recent "Couldn't Answer" Questions</h4>
+      <div id="chatUnansweredList" class="admin-list-grid"></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="adminCodeModal" style="display:none;">
+  <div class="modal-card" style="max-width:380px;text-align:center;">
+    <h3 id="adminCodeTitle" style="font-size:18px;font-weight:700;margin-bottom:8px;">🔐 Admin Access Code</h3>
+    <p id="adminCodeDesc" style="color:var(--muted);font-size:13px;margin-bottom:18px;">Enter the secret admin code to continue.</p>
+    <input type="password" id="adminCodeInput" placeholder="Enter code" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--text);font-family:'Inter';font-size:15px;text-align:center;letter-spacing:2px;margin-bottom:14px;">
+    <button type="button" class="btn btn-primary" id="adminCodeSubmit" style="width:100%;justify-content:center;">Continue</button>
+    <p id="adminCodeMsg" style="font-size:12.5px;min-height:16px;margin-top:10px;color:var(--pink);"></p>
+    <button type="button" id="adminCodeCancel" style="margin-top:6px;background:none;border:none;color:var(--muted);font-size:12.5px;cursor:pointer;">Cancel</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="editPackageModal" style="display:none;">
+  <div class="modal-card" style="max-width:480px;">
+    <button class="modal-close" id="editPackageClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:18px;font-weight:700;margin-bottom:16px;">Edit Package</h3>
+    <form id="editPackageForm" class="admin-form">
+      <input type="text" id="editProdSection" placeholder="Section" required class="full">
+      <input type="text" id="editProdName" placeholder="Package name" required class="full">
+      <input type="text" id="editProdDesc" placeholder="Short description" class="full">
+      <div class="full">
+        <label style="display:block;font-size:12px;color:var(--muted);margin-bottom:8px;">Price Tiers</label>
+        <div id="editProdTiersList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:10px;"></div>
+        <button type="button" id="editAddTierBtn" class="mini-btn">+ Add Price Tier</button>
+      </div>
+      <button type="submit" class="btn btn-primary full">Save Changes</button>
+      <p id="editPackageMsg" class="full" style="font-size:13px;min-height:16px;"></p>
+    </form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="imageCropperModal" style="display:none;">
+  <div class="modal-card" style="max-width:380px;text-align:center;">
+    <h3 style="font-size:18px;font-weight:700;margin-bottom:6px;">Position the Photo</h3>
+    <p style="color:var(--muted);font-size:12.5px;margin-bottom:16px;">Drag to reposition, use the slider to zoom.</p>
+    <div id="cropperViewport" style="width:280px;height:280px;margin:0 auto 16px;border-radius:50%;overflow:hidden;position:relative;background:var(--bg-alt);border:2px solid var(--line);cursor:grab;touch-action:none;">
+      <img id="cropperImage" style="position:absolute;top:50%;left:50%;transform-origin:center;user-select:none;pointer-events:none;" draggable="false">
+    </div>
+    <input type="range" id="cropperZoom" min="100" max="300" value="100" style="width:100%;margin-bottom:18px;">
+    <div style="display:flex;gap:10px;">
+      <button type="button" class="btn btn-outline" id="cropperCancel" style="flex:1;justify-content:center;">Cancel</button>
+      <button type="button" class="btn btn-primary" id="cropperConfirm" style="flex:1;justify-content:center;">Set as Profile Picture</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="galleryPickerModal" style="display:none;">
+  <div class="modal-card" style="max-width:520px;">
+    <button class="modal-close" id="galleryPickerClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:18px;font-weight:700;margin-bottom:14px;">Choose an Image</h3>
+    <label class="file-label" style="display:inline-flex;align-items:center;gap:8px;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 16px;cursor:pointer;font-size:13px;margin-bottom:16px;">
+      📤 Upload New Image
+      <input type="file" id="galleryUploadNewInput" accept="image/*" style="display:none;">
+    </label>
+    <div id="galleryPickerGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-height:60vh;overflow-y:auto;"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="referralModal" style="display:none;">
+  <div class="modal-card" style="max-width:420px;">
+    <button class="modal-close" id="referralClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:6px;">🎁 Referral Program</h3>
+    <div id="referralBody"></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="otpModal" style="display:none;">
+  <div class="modal-card" style="max-width:380px;text-align:center;">
+    <button class="modal-close" id="otpClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:8px;">Verify Your Email</h3>
+    <p style="color:var(--muted);font-size:13.5px;margin-bottom:8px;">We sent a 6-digit code to <b id="otpEmailLabel" style="color:var(--text);"></b></p>
+    <p style="color:var(--gold-text);font-size:12px;margin-bottom:22px;">📩 Don't see it in your inbox? Please check your Spam / Junk folder too.</p>
+    <input type="text" id="otpCodeInput" class="otp-input" maxlength="6" inputmode="numeric" placeholder="------">
+    <button type="button" class="btn btn-primary" id="otpVerifyBtn" style="width:100%;justify-content:center;">Verify</button>
+    <p id="otpMsg" style="font-size:13px;min-height:16px;margin-top:12px;"></p>
+    <span id="otpResend">Didn't get it? <a href="#" id="otpResendLink">Resend code</a></span>
+  </div>
+</div>
+
+<button class="chat-fab" id="chatFab" aria-label="Chat with us">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+</button>
+
+<div class="chat-window" id="chatWindow" role="dialog" aria-label="Canvas Assistant chat">
+  <div class="chat-header">
+    <div class="chat-avatar">🤖</div>
+    <b id="chatHeaderTitle">Canvas Assistant</b>
+    <div class="chat-lang-toggle">
+      <button type="button" id="chatLangEn" class="active">EN</button>
+      <button type="button" id="chatLangSi">සිං</button>
+    </div>
+    <button type="button" class="chat-clear-btn" id="chatClearBtn" aria-label="Clear chat history" title="Clear chat history">
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m3 0-1 14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2L4 6"/></svg>
+    </button>
+    <button class="chat-close" id="chatClose" aria-label="Close chat">&times;</button>
+  </div>
+  <div class="chat-body" id="chatBody" role="log" aria-live="polite" aria-label="Chat messages"></div>
+  <div class="chat-suggestions" id="chatSuggestions"></div>
+  <div class="chat-input-row">
+    <input type="text" id="chatInput" placeholder="Ask about our services…" aria-label="Type your question">
+    <button type="button" id="chatMicBtn" aria-label="Speak your question">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v4M8 23h8"/></svg>
+    </button>
+    <button type="button" id="chatSendBtn" aria-label="Send message">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+    </button>
+  </div>
+</div>
+
+<button class="cart-fab" id="cartFab" aria-label="Open cart">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+  <span class="cart-count" id="cartCount" style="display:none;">0</span>
+</button>
+
+<button type="button" id="backToTopBtn" aria-label="Back to top" style="display:none;">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<button type="button" id="stickyCartBar" style="display:none;">
+  <span id="stickyCartBarText">0 items</span>
+  <span id="stickyCartBarTotal">Rs. 0</span>
+</button>
+
+<div class="modal-overlay" id="cartModal" style="display:none;">
+  <div class="modal-card" style="max-width:420px;">
+    <button class="modal-close" id="cartClose" aria-label="Close">&times;</button>
+    <h3 style="font-size:19px;font-weight:700;margin-bottom:14px;">Your Cart</h3>
+    <div class="checkout-steps" id="checkoutSteps" style="display:none;">
+      <div class="checkout-step active" data-step="cart"><span>1</span>Cart</div>
+      <div class="checkout-step" data-step="details"><span>2</span>Details</div>
+      <div class="checkout-step" data-step="payment"><span>3</span>Payment</div>
+    </div>
+    <div id="cartItemsList"></div>
+    <div id="frequentlyBookedWrap" style="display:none;"></div>
+    <div class="cart-total-row cart-total-sticky" id="cartTotalRow" style="display:none;">
+      <span>Total</span><span id="cartTotalAmount">Rs. 0</span>
+    </div>
+    <p id="estimatedCompletionNote" style="display:none;font-size:12px;color:var(--muted);margin-top:8px;">⏱ Most orders like this are typically completed within 5-10 working days after the event — your admin will confirm an exact timeline.</p>
+    <div id="discountItemPicker" style="display:none;margin-top:10px;"></div>
+    <div id="cartEventDetails" style="display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px;">
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">Tell us about your event — all fields required to checkout.</p>
+      <label style="display:block;font-size:12px;color:var(--muted);margin-bottom:5px;">Event Date</label>
+      <input type="date" id="cartEventDate" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:12px;">
+      <label style="display:block;font-size:12px;color:var(--muted);margin-bottom:5px;">Event Start Time (we arrive a few hours early)</label>
+      <input type="time" id="cartEventTime" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;margin-bottom:12px;">
+      <label style="display:block;font-size:12px;color:var(--muted);margin-bottom:5px;">Location — Google Maps link</label>
+      <input type="url" id="cartEventLocation" placeholder="https://maps.app.goo.gl/… or https://goo.gl/maps/…" style="width:100%;background:var(--bg-alt);border:1px solid var(--line);border-radius:10px;padding:11px 14px;color:var(--text);font-family:'Inter';font-size:13.5px;">
+      <p id="cartEventMsg" style="font-size:12px;color:var(--pink);margin-top:8px;min-height:14px;"></p>
+    </div>
+    <div id="cartAdvanceSection" style="display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px;">
+      <p style="font-size:12.5px;color:var(--muted);margin-bottom:12px;">Would you like to pay an advance now, or discuss it with our team first?</p>
+      <div style="display:flex;gap:10px;margin-bottom:14px;">
+        <button type="button" class="btn btn-outline advance-choice-btn" data-choice="later" style="flex:1;justify-content:center;">💬 Discuss with Admin</button>
+        <button type="button" class="btn btn-outline advance-choice-btn" data-choice="now" style="flex:1;justify-content:center;">💳 Pay Advance Now</button>
+      </div>
+      <div id="advanceNowPanel" style="display:none;">
+        <div class="pay-method">
+          <div class="pay-method-head" style="color:var(--gold-text);">🟡 Binance Pay</div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Binance ID</span>1247653592</div><button type="button" class="copy-btn" data-copy="1247653592">Copy</button></div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Name</span>Adeesha Dasun</div><button type="button" class="copy-btn" data-copy="Adeesha Dasun">Copy</button></div>
+        </div>
+        <div class="pay-method">
+          <div class="pay-method-head" style="color:var(--blue);">🏦 National Savings Bank</div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Account Number</span>3000 760 955 94</div><button type="button" class="copy-btn" data-copy="300076095594">Copy</button></div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Account Name</span>Mr P A D I Dabare</div><button type="button" class="copy-btn" data-copy="Mr P A D I Dabare">Copy</button></div>
+        </div>
+        <div class="pay-method">
+          <div class="pay-method-head" style="color:var(--blue);">🏦 Bank of Ceylon</div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Account Number</span>71698183</div><button type="button" class="copy-btn" data-copy="71698183">Copy</button></div>
+          <div class="pay-row"><div class="pay-row-text"><span class="pay-label">Account Name</span>P A D I Dabare</div><button type="button" class="copy-btn" data-copy="P A D I Dabare">Copy</button></div>
+        </div>
+        <label class="file-label" style="display:block;margin-bottom:10px;">📎 Upload payment proof (PDF or screenshot)
+          <input type="file" accept="image/*,.pdf" id="advanceProofInput" style="display:none;">
+        </label>
+        <img id="advanceProofPreview" style="display:none;max-width:140px;border-radius:8px;border:1px solid var(--line);margin-bottom:10px;">
+        <p id="advanceProofFileName" style="font-size:12px;color:var(--muted);margin-bottom:10px;"></p>
+        <div id="advanceProofOcrStatus"></div>
+      </div>
+      <p id="cartAdvanceMsg" style="font-size:12px;color:var(--pink);margin-top:4px;min-height:14px;"></p>
+    </div>
+    <button type="button" class="btn btn-primary" id="cartCheckoutBtn" style="width:100%;justify-content:center;margin-top:18px;">Checkout via WhatsApp</button>
+    <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:10px;">This sends your cart details to us on WhatsApp so we can confirm and arrange payment.</p>
+  </div>
+</div>
+
+<div id="greetToast"></div>
+
+<!-- AI-generated professional voice — same consistent voice for every visitor. English and Sinhala
+     versions; the correct one plays automatically based on the site's EN/සිං language toggle. -->
+<audio id="welcomeVoiceAudioEn" preload="auto">
+  <source src="assets/welcome-voice.mp3" type="audio/mpeg">
+</audio>
+<audio id="welcomeVoiceAudioSi" preload="auto">
+  <source src="assets/welcome-voice-si.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🔧 Background music — add your own royalty-free/copyright-free instrumental track (no vocals) at assets/background-music.mp3.
+     Good free sources: pixabay.com/music (free, no attribution needed), YouTube Audio Library, freemusicarchive.org (check license). -->
+<audio id="bgMusic" loop preload="auto">
+  <source src="assets/background-music.mp3" type="audio/mpeg">
+</audio>
+<button type="button" id="bgMusicToggle" aria-label="Toggle background music" style="display:none;position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:250;background:var(--card);border:1px solid var(--line);border-radius:100px;padding:9px 16px;font-size:12px;font-weight:600;color:var(--text);cursor:pointer;font-family:'Inter';align-items:center;gap:8px;">
+  🎵 <span id="bgMusicLabel">Music On</span>
+</button>
+<button type="button" id="speechMuteBtn" aria-label="Mute welcome speech" style="display:none;position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:251;background:var(--grad);border:none;border-radius:100px;padding:10px 18px;font-size:12.5px;font-weight:700;color:#0a0a0d;cursor:pointer;font-family:'Inter';align-items:center;gap:8px;box-shadow:0 12px 30px -8px rgba(255,61,119,0.5);">
+  🔊 Speaking… tap to mute
+</button>
+
+<script src="theme-utils.js"></script>
+
+<!-- ============================================================
+     REVIEWS SYSTEM — powered by Firebase Firestore (free tier)
+     1. Create a project at https://console.firebase.google.com
+     2. Build > Firestore Database > Create database (start in test mode, region closest to Sri Lanka e.g. asia-south1)
+     3. Project settings (gear icon) > General > Add app > Web (</>) > copy the firebaseConfig object
+     4. Paste it below, replacing the placeholder values
+     5. In Firestore > Rules, paste the security rules from the README section below
+============================================================ -->
+<script type="module" src="main.js"></script>
+
+</body>
+</html>
